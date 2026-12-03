@@ -6,8 +6,6 @@ PyTorch implementation of *LSAL-Net: Local Spectral Adaptive Learning Network fo
 
 LSAL-Net detects land-cover changes from two hyperspectral images of the same scene acquired at different times. Local Adaptive Spectral Weight Learning (LASWL) identifies informative bands within each superpixel. Differential Feature Interactive Fusion (DFIF) combines features from the two dates, and Spectral Alignment Cross-Attention (SACA) aligns the original and spectrally enhanced features.
 
-![Overview of the LSAL-Net architecture](assets/lsal-net-architecture.png)
-
 ## Requirements
 
 - Python 3.9
